@@ -1,4 +1,5 @@
 - [x] readme
 - [x] 优化打包目标
 - [x] css适配
-- [x] 合并mask.css样式到acp.css中
+- [ ] 合并mask.css样式到acp.css中
+- [ ] es文件中，不合并依赖
